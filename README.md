@@ -158,7 +158,7 @@ Subcategories:
 
 
 ### VERS
-The work is versification or poetic extension of another poem
+The work is a versification or a poetic extension of another poem
 
 Subcategories:
 
