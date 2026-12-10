@@ -94,7 +94,6 @@ Subcategories:
 * ABR.muqtasar
 * ABR.iqtisar
 * ABR.muqtadab
-* ABR.nazm
 
 ### COMM
 The current work is a commentary of work A / the words of person A
@@ -157,6 +156,14 @@ Subcategories:
 
 * TRANSM.riwaya
 
+
+### VERS
+The work is versification or poetic extension of another poem
+
+Subcategories:
+
+* VERS.nazm
+* VERS.takhmis
 
 # ADDENDUM: Suggestion for update (MGR)
 
